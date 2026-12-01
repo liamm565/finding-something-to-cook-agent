@@ -1,22 +1,9 @@
 # Finding something to cook
 
-The cook path. It lists recipes and opens one by its slug.
+A short list of recipes. Open one by its slug.
 
-Part of [Little Works](https://little-works.com). This repository is a small sample of that product. It is not the production service.
+[Little Works](https://little-works.com).
 
-## Run the sample
+Node 22+. `npm run demo` prints Bean stew and Green salad, then Bean stew's ingredients (beans, onion, stock), then `missing` for a slug that isn't there.
 
-Node.js 22 or newer. From this directory:
-
-```
-npm run demo
-```
-
-No install. The demo uses two made-up recipes.
-
-You should see both titles, then Bean stew with its three ingredients, then `missing` for an unknown slug.
-
-## Files
-
-- `src/recipes.ts` — list titles, then open one slug.
-- `src/demo.ts` — runs a hit and a miss.
+`src/recipes.ts` is the list and the lookup. `src/demo.ts` tries one real slug and one bad one.
